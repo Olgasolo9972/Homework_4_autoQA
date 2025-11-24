@@ -1,0 +1,24 @@
+### **.gitignore**
+```gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Logs
+*.log
+
+# pytest cache
+.pytest_cache/
